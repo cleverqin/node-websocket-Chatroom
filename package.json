@@ -13,7 +13,16 @@
     "serve": "vue-cli-service serve",
     "build": "vue-cli-service build",
     "lint": "vue-cli-service lint",
-    "prod": "node server/index.js"
+    "prod": "node server/index.js",
+    "test": "jest",
+    "test:unit": "jest tests/unit/",
+    "test:frontend": "jest tests/frontend/",
+    "test:integration": "jest tests/integration/",
+    "test:exception": "jest tests/exception/",
+    "test:performance": "jest tests/performance/",
+    "test:coverage": "jest --coverage",
+    "test:all": "jest tests/unit/ tests/frontend/ tests/integration/ tests/exception/ tests/performance/",
+    "test:quick": "jest tests/unit/ tests/frontend/"
   },
   "dependencies": {
     "core-js": "^3.6.5",
@@ -28,6 +37,7 @@
     "babel-eslint": "^10.1.0",
     "eslint": "^6.7.2",
     "eslint-plugin-vue": "^6.2.2",
+    "jest": "^29.7.0",
     "jsonwebtoken": "^8.5.1",
     "socket.io": "^4.4.0",
     "less": "^3.0.4",
